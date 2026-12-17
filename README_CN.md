@@ -1,6 +1,6 @@
 # SimTradeDesk
 
-[English](./README.md) | **中文** | [Deutsch](./README_DE.md)
+[English](./README.md) | **简体中文** | [Deutsch](./README_DE.md) | [繁體中文（台灣）](./README_TW.md) | [繁體中文（香港）](./README_HK.md)
 
 SimTradeDesk 是 SimTradeLab 的专属桌面版，提供快速、安全、完全本地化的策略开发、回测、模拟交易与券商端部署环境。它基于开源的 SimTradeLab 内核，同时提供更精致的商业级桌面体验。
 
@@ -17,7 +17,7 @@ SimTradeDesk 是 SimTradeLab 的专属桌面版，提供快速、安全、完全
 - **版本历史** — 自动保存策略快照，支持差异对比和一键恢复
 - **CSV / PNG 导出** — 数据和图表导出
 - **内置终端** — 集成命令行面板，方便快速调试
-- **多语言界面** — 中文 / 英文 / 德文
+- **多语言界面** — 简体中文 / 英文 / 德文 / 繁体中文（台湾，`zh-TW`）/ 繁体中文（香港，`zh-HK`）
 - **跨平台** — Windows、macOS、Linux
 
 ## 演示

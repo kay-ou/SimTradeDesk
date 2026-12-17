@@ -1,6 +1,6 @@
 # SimTradeDesk
 
-**English** | [中文](./README_CN.md) | [Deutsch](./README_DE.md)
+**English** | [简体中文](./README_CN.md) | [Deutsch](./README_DE.md) | [繁體中文（台灣）](./README_TW.md) | [繁體中文（香港）](./README_HK.md)
 
 SimTradeDesk is the dedicated desktop edition of SimTradeLab, delivering a fast, secure, and fully local environment for strategy development, backtesting, simulation, and broker-side deployment. It builds on the open-source SimTradeLab core while offering a refined, commercial-grade desktop experience.
 
@@ -17,7 +17,7 @@ SimTradeDesk is the dedicated desktop edition of SimTradeLab, delivering a fast,
 - **Version history** — automatic strategy snapshots with diff view and one-click restore
 - **CSV / PNG export** — export data tables and charts
 - **Built-in terminal** — integrated command-line panel for quick debugging
-- **Multi-language UI** — Chinese / English / German
+- **Multi-language UI** — Simplified Chinese / English / German / Traditional Chinese (Taiwan, `zh-TW`) / Traditional Chinese (Hong Kong, `zh-HK`)
 - **Cross-platform** — Windows, macOS, Linux
 
 ## Demo
