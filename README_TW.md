@@ -22,9 +22,27 @@ SimTradeDesk 是 SimTradeLab 的專屬桌面版，提供快速、安全、完全
 
 ## 互動演示
 
-[![工作區預覽](screenshot/zh-TW/workspace-preview.gif)](https://simtrade.cc.cd/#workflow)
+[![工作區預覽](screenshot/workflows/zh-TW/strategy-flow.gif)](https://simtrade.cc.cd/#workflow)
 
 [體驗互動工作區 ↗](https://simtrade.cc.cd/#workflow) · [下載 SimTradeDesk](https://github.com/kay-ou/SimTradeDesk/releases/latest)
+
+## 實際使用流程
+
+### 從交易想法到回測結果
+
+選擇當地市場範例 → 修改參數 → 儲存並執行 → 檢查收益、回撤與交易紀錄。
+
+| 不寫程式也能建立策略 | 檢視一筆交易 |
+| :---: | :---: |
+| [![不寫程式也能建立策略](screenshot/workflows/zh-TW/lowcode-flow.gif)](screenshot/workflows/zh-TW/lowcode-flow/5.png) | [![檢視一筆交易](screenshot/workflows/zh-TW/trade-replay.gif)](screenshot/workflows/zh-TW/trade-replay/2.png) |
+| 選擇股票池，設定篩選與排序，設定部位與風控，檢查設定後執行回測。 | 開啟交易明細，點選紀錄查看對應股票的 K 線、買賣標記與成交量。 |
+
+低程式碼與交易檢視範例使用 A 股；所有演示皆使用範例資料。
+
+持續改善策略：
+
+- [最佳化期間與樣本外保留期間驗證](screenshot/zh-TW/optimizier.png)
+- [儲存、比較並還原策略版本](screenshot/zh-TW/verion_diff.png)
 
 ## 螢幕截圖
 
