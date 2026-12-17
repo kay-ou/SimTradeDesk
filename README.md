@@ -22,22 +22,42 @@ SimTradeDesk is the dedicated desktop edition of SimTradeLab, delivering a fast,
 
 ## Demo
 
-![SimTradeDesk Demo](screenshot/demo.gif)
+[![Workspace preview](screenshot/workspace-preview.gif)](https://simtrade.cc.cd/#workflow)
+
+[Try the interactive workspace ↗](https://simtrade.cc.cd/#workflow) · [Download SimTradeDesk](https://github.com/kay-ou/SimTradeDesk/releases/latest)
 
 ## Screenshots
 
-| Screenshot                                           | Description                                    |
-| ---------------------------------------------------- | ---------------------------------------------- |
-| ![Login](screenshot/Login.png)                       | Login interface                                |
-| ![Main Interface](screenshot/main.png)               | Main interface of SimTradeDesk                 |
-| ![Dark Mode](screenshot/dark_mode.png)               | Dark theme mode                                |
-| ![NAV Overlay](screenshot/NAV_overlay.png)           | Backtest comparison with overlayed NAV curves  |
-| ![Trade Details](screenshot/trade_details.png)       | Trade details table                            |
-| ![Optimizer](screenshot/optimizier.png)              | Parameter optimizer interface                  |
-| ![Data Management](screenshot/data_management.png)   | Data management interface                      |
-| ![Version Diff](screenshot/verion_diff.png)          | Version history with diff view                 |
-| ![User Settings](screenshot/user_settings.png)       | User settings interface                        |
-| ![Terminal](screenshot/terminal.png)                 | Built-in terminal for quick debugging          |
+Screenshots use the current desktop interface with illustrative data. Click an image to view it at full size.
+
+[![Strategy workspace](screenshot/main.png)](screenshot/main.png)
+
+| Low-code strategies · A-shares | Performance & risk |
+| :---: | :---: |
+| [![Low-code strategies · A-shares](screenshot/lowcode.png)](screenshot/lowcode.png) | [![Performance & risk](screenshot/results.png)](screenshot/results.png) |
+
+| Dark workspace | Parameter optimization |
+| :---: | :---: |
+| [![Dark workspace](screenshot/dark_mode.png)](screenshot/dark_mode.png) | [![Parameter optimization](screenshot/optimizier.png)](screenshot/optimizier.png) |
+
+<details>
+<summary>More workspace views</summary>
+
+| Compare backtests | Trade details |
+| :---: | :---: |
+| [![Compare backtests](screenshot/NAV_overlay.png)](screenshot/NAV_overlay.png) | [![Trade details](screenshot/trade_details.png)](screenshot/trade_details.png) |
+
+| Data management | Version comparison |
+| :---: | :---: |
+| [![Data management](screenshot/data_management.png)](screenshot/data_management.png) | [![Version comparison](screenshot/verion_diff.png)](screenshot/verion_diff.png) |
+
+| Settings & markets | Sign in |
+| :---: | :---: |
+| [![Settings & markets](screenshot/user_settings.png)](screenshot/user_settings.png) | [![Sign in](screenshot/Login.png)](screenshot/Login.png) |
+
+[![Integrated terminal](screenshot/terminal.png)](screenshot/terminal.png)
+
+</details>
 
 
 ## Download

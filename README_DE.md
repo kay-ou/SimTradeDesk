@@ -22,22 +22,42 @@ SimTradeDesk ist die dedizierte Desktop-Edition von SimTradeLab und bietet eine 
 
 ## Demo
 
-![SimTradeDesk Demo](screenshot/demo.gif)
+[![Workspace-Vorschau](screenshot/de/workspace-preview.gif)](https://simtrade.cc.cd/#workflow)
+
+[Interaktiven Workspace ausprobieren ↗](https://simtrade.cc.cd/#workflow) · [SimTradeDesk herunterladen](https://github.com/kay-ou/SimTradeDesk/releases/latest)
 
 ## Screenshots
 
-| Screenshot | Beschreibung |
-| --- | --- |
-| ![Login](screenshot/Login.png) | Anmeldeoberfläche |
-| ![Hauptoberfläche](screenshot/main.png) | Hauptoberfläche von SimTradeDesk |
-| ![Dunkelmodus](screenshot/dark_mode.png) | Dunkles Farbschema |
-| ![NAV-Überlagerung](screenshot/NAV_overlay.png) | Backtest-Vergleich mit überlagerten NAV-Kurven |
-| ![Handelsdetails](screenshot/trade_details.png) | Handelsdetail-Tabelle |
-| ![Optimierer](screenshot/optimizier.png) | Parameteroptimierung |
-| ![Datenverwaltung](screenshot/data_management.png) | Datenverwaltung |
-| ![Versions-Diff](screenshot/verion_diff.png) | Versionshistorie mit Diff-Ansicht |
-| ![Einstellungen](screenshot/user_settings.png) | Benutzereinstellungen |
-| ![Terminal](screenshot/terminal.png) | Integriertes Terminal |
+Die Screenshots zeigen die aktuelle Desktop-Oberfläche mit Beispieldaten. Bilder anklicken, um sie in voller Größe zu öffnen.
+
+[![Strategie-Workspace](screenshot/de/main.png)](screenshot/de/main.png)
+
+| Low-Code-Strategien · A-Aktien | Rendite & Risiko |
+| :---: | :---: |
+| [![Low-Code-Strategien · A-Aktien](screenshot/de/lowcode.png)](screenshot/de/lowcode.png) | [![Rendite & Risiko](screenshot/de/results.png)](screenshot/de/results.png) |
+
+| Dunkler Workspace | Parameteroptimierung |
+| :---: | :---: |
+| [![Dunkler Workspace](screenshot/de/dark_mode.png)](screenshot/de/dark_mode.png) | [![Parameteroptimierung](screenshot/de/optimizier.png)](screenshot/de/optimizier.png) |
+
+<details>
+<summary>Weitere Workspace-Ansichten</summary>
+
+| Backtests vergleichen | Handelsdetails |
+| :---: | :---: |
+| [![Backtests vergleichen](screenshot/de/NAV_overlay.png)](screenshot/de/NAV_overlay.png) | [![Handelsdetails](screenshot/de/trade_details.png)](screenshot/de/trade_details.png) |
+
+| Datenverwaltung | Versionsvergleich |
+| :---: | :---: |
+| [![Datenverwaltung](screenshot/de/data_management.png)](screenshot/de/data_management.png) | [![Versionsvergleich](screenshot/de/verion_diff.png)](screenshot/de/verion_diff.png) |
+
+| Einstellungen & Märkte | Anmelden |
+| :---: | :---: |
+| [![Einstellungen & Märkte](screenshot/de/user_settings.png)](screenshot/de/user_settings.png) | [![Anmelden](screenshot/de/Login.png)](screenshot/de/Login.png) |
+
+[![Integriertes Terminal](screenshot/de/terminal.png)](screenshot/de/terminal.png)
+
+</details>
 
 ## Download
 

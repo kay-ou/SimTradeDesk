@@ -20,20 +20,44 @@ SimTradeDesk 是 SimTradeLab 的專屬桌面版，提供快速、安全、完全
 - **多語言介面** — 簡體中文 / 英文 / 德文 / 繁體中文（台灣，`zh-TW`）/ 繁體中文（香港，`zh-HK`）
 - **跨平台** — Windows、macOS、Linux
 
+## 互動演示
+
+[![工作區預覽](screenshot/zh-TW/workspace-preview.gif)](https://simtrade.cc.cd/#workflow)
+
+[體驗互動工作區 ↗](https://simtrade.cc.cd/#workflow) · [下載 SimTradeDesk](https://github.com/kay-ou/SimTradeDesk/releases/latest)
+
 ## 螢幕截圖
 
-| 截圖 | 說明 |
-| --- | --- |
-| ![登入介面](screenshot/登录界面.png) | 登入介面 |
-| ![主介面](screenshot/主界面.png) | SimTradeDesk 主介面 |
-| ![深色主題](screenshot/深色主题.png) | 深色主題模式 |
-| ![淨值曲線比較](screenshot/净值曲线对比.png) | 回測結果淨值曲線比較 |
-| ![交易明細](screenshot/交易明细.png) | 交易明細表 |
-| ![最佳化器](screenshot/优化器.png) | 參數最佳化器介面 |
-| ![資料管理](screenshot/数据管理.png) | 資料管理介面 |
-| ![版本比較](screenshot/版本对比.png) | 策略版本比較 |
-| ![使用者設定](screenshot/用户设置.png) | 使用者設定介面 |
-| ![嵌入式終端機](screenshot/终端嵌入.png) | 內建終端機面板 |
+截圖來自目前的桌面介面，使用範例資料。點選圖片可查看高解析度原圖。
+
+[![策略工作區](screenshot/zh-TW/main.png)](screenshot/zh-TW/main.png)
+
+| 低程式碼策略 · A股 | 收益與風險 |
+| :---: | :---: |
+| [![低程式碼策略 · A股](screenshot/zh-TW/lowcode.png)](screenshot/zh-TW/lowcode.png) | [![收益與風險](screenshot/zh-TW/results.png)](screenshot/zh-TW/results.png) |
+
+| 深色工作區 | 參數最佳化 |
+| :---: | :---: |
+| [![深色工作區](screenshot/zh-TW/dark_mode.png)](screenshot/zh-TW/dark_mode.png) | [![參數最佳化](screenshot/zh-TW/optimizier.png)](screenshot/zh-TW/optimizier.png) |
+
+<details>
+<summary>更多工作區畫面</summary>
+
+| 回測比較 | 交易明細 |
+| :---: | :---: |
+| [![回測比較](screenshot/zh-TW/NAV_overlay.png)](screenshot/zh-TW/NAV_overlay.png) | [![交易明細](screenshot/zh-TW/trade_details.png)](screenshot/zh-TW/trade_details.png) |
+
+| 資料管理 | 版本比較 |
+| :---: | :---: |
+| [![資料管理](screenshot/zh-TW/data_management.png)](screenshot/zh-TW/data_management.png) | [![版本比較](screenshot/zh-TW/verion_diff.png)](screenshot/zh-TW/verion_diff.png) |
+
+| 設定與市場 | 登入 |
+| :---: | :---: |
+| [![設定與市場](screenshot/zh-TW/user_settings.png)](screenshot/zh-TW/user_settings.png) | [![登入](screenshot/zh-TW/Login.png)](screenshot/zh-TW/Login.png) |
+
+[![內建終端機](screenshot/zh-TW/terminal.png)](screenshot/zh-TW/terminal.png)
+
+</details>
 
 ## 下載
 

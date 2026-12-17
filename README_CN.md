@@ -22,22 +22,42 @@ SimTradeDesk 是 SimTradeLab 的专属桌面版，提供快速、安全、完全
 
 ## 演示
 
-![SimTradeDesk 演示](screenshot/demo.gif)
+[![工作区预览](screenshot/工作区预览.gif)](https://simtrade.cc.cd/#workflow)
+
+[体验互动工作区 ↗](https://simtrade.cc.cd/#workflow) · [下载 SimTradeDesk](https://github.com/kay-ou/SimTradeDesk/releases/latest)
 
 ## 截图
 
-| 截图 | 描述 |
-| ---- | ---- |
-| ![登录界面](screenshot/登录界面.png) | 登录界面 |
-| ![主界面](screenshot/主界面.png) | SimTradeDesk 主界面 |
-| ![深色主题](screenshot/深色主题.png) | 深色主题模式 |
-| ![净值曲线对比](screenshot/净值曲线对比.png) | 回测结果净值曲线对比 |
-| ![交易明细](screenshot/交易明细.png) | 交易明细表 |
-| ![优化器](screenshot/优化器.png) | 参数优化器界面 |
-| ![数据管理](screenshot/数据管理.png) | 数据管理界面 |
-| ![版本对比](screenshot/版本对比.png) | 策略版本对比 |
-| ![用户设置](screenshot/用户设置.png) | 用户设置界面 |
-| ![终端嵌入](screenshot/终端嵌入.png) | 内置终端面板 |
+截图来自当前桌面界面，使用示例数据。点击图片可查看高清原图。
+
+[![策略工作区](screenshot/主界面.png)](screenshot/主界面.png)
+
+| 低代码策略 · A股 | 收益与风险 |
+| :---: | :---: |
+| [![低代码策略 · A股](screenshot/低代码策略.png)](screenshot/低代码策略.png) | [![收益与风险](screenshot/回测分析.png)](screenshot/回测分析.png) |
+
+| 深色工作区 | 参数优化 |
+| :---: | :---: |
+| [![深色工作区](screenshot/深色主题.png)](screenshot/深色主题.png) | [![参数优化](screenshot/优化器.png)](screenshot/优化器.png) |
+
+<details>
+<summary>更多工作区画面</summary>
+
+| 回测对比 | 交易明细 |
+| :---: | :---: |
+| [![回测对比](screenshot/净值曲线对比.png)](screenshot/净值曲线对比.png) | [![交易明细](screenshot/交易明细.png)](screenshot/交易明细.png) |
+
+| 数据管理 | 版本对比 |
+| :---: | :---: |
+| [![数据管理](screenshot/数据管理.png)](screenshot/数据管理.png) | [![版本对比](screenshot/版本对比.png)](screenshot/版本对比.png) |
+
+| 设置与市场 | 登录 |
+| :---: | :---: |
+| [![设置与市场](screenshot/用户设置.png)](screenshot/用户设置.png) | [![登录](screenshot/登录界面.png)](screenshot/登录界面.png) |
+
+[![内置终端](screenshot/终端嵌入.png)](screenshot/终端嵌入.png)
+
+</details>
 
 ## 下载
 
