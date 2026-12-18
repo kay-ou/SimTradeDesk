@@ -22,7 +22,7 @@ SimTradeDesk 是 SimTradeLab 的專屬桌面版，提供快速、安全、完全
 
 ## 互動示範
 
-[![工作區預覽](screenshot/workflows/zh-HK/strategy-flow.gif)](https://simtrade.cc.cd/#workflow)
+[![工作區預覽](screenshot/workflows/zh-HK/strategy-flow.gif)](screenshot/workflows/zh-HK/strategy-flow.gif)
 
 [體驗互動工作區 ↗](https://simtrade.cc.cd/#workflow) · [下載 SimTradeDesk](https://github.com/kay-ou/SimTradeDesk/releases/latest)
 
@@ -34,7 +34,7 @@ SimTradeDesk 是 SimTradeLab 的專屬桌面版，提供快速、安全、完全
 
 | 不用寫代碼也能建立策略 | 復盤一筆交易 |
 | :---: | :---: |
-| [![不用寫代碼也能建立策略](screenshot/workflows/zh-HK/lowcode-flow.gif)](screenshot/workflows/zh-HK/lowcode-flow/5.png) | [![復盤一筆交易](screenshot/workflows/zh-HK/trade-replay.gif)](screenshot/workflows/zh-HK/trade-replay/2.png) |
+| [![不用寫代碼也能建立策略](screenshot/workflows/zh-HK/lowcode-flow.gif)](screenshot/workflows/zh-HK/lowcode-flow.gif) | [![復盤一筆交易](screenshot/workflows/zh-HK/trade-replay.gif)](screenshot/workflows/zh-HK/trade-replay.gif) |
 | 選擇股票池，設定篩選與排序，配置持倉與風控，檢查設定後執行回測。 | 開啟交易明細，點擊紀錄查看對應股票的 K 線、買賣標記與成交量。 |
 
 低代碼與交易復盤示例使用 A 股；所有演示均使用示例數據。

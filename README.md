@@ -22,7 +22,7 @@ SimTradeDesk is the dedicated desktop edition of SimTradeLab, delivering a fast,
 
 ## Demo
 
-[![Workspace preview](screenshot/workflows/en/strategy-flow.gif)](https://simtrade.cc.cd/#workflow)
+[![Workspace preview](screenshot/workflows/en/strategy-flow.gif)](screenshot/workflows/en/strategy-flow.gif)
 
 [Try the interactive workspace ↗](https://simtrade.cc.cd/#workflow) · [Download SimTradeDesk](https://github.com/kay-ou/SimTradeDesk/releases/latest)
 
@@ -34,7 +34,7 @@ Choose a regional example → edit its parameters → save and run → inspect r
 
 | Build a strategy without code | Replay a trade |
 | :---: | :---: |
-| [![Build a strategy without code](screenshot/workflows/en/lowcode-flow.gif)](screenshot/workflows/en/lowcode-flow/5.png) | [![Replay a trade](screenshot/workflows/en/trade-replay.gif)](screenshot/workflows/en/trade-replay/2.png) |
+| [![Build a strategy without code](screenshot/workflows/en/lowcode-flow.gif)](screenshot/workflows/en/lowcode-flow.gif) | [![Replay a trade](screenshot/workflows/en/trade-replay.gif)](screenshot/workflows/en/trade-replay.gif) |
 | Choose a stock universe, set filters and ranking, configure positions and risk, then review and backtest. | Open the trade table and click a record to inspect its candlestick chart, buy/sell markers and volume. |
 
 The low-code and trade-replay examples use A-shares. All demonstrations use illustrative data.

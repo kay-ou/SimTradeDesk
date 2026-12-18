@@ -22,7 +22,7 @@ SimTradeDesk ist die dedizierte Desktop-Edition von SimTradeLab und bietet eine 
 
 ## Demo
 
-[![Workspace-Vorschau](screenshot/workflows/de/strategy-flow.gif)](https://simtrade.cc.cd/#workflow)
+[![Workspace-Vorschau](screenshot/workflows/de/strategy-flow.gif)](screenshot/workflows/de/strategy-flow.gif)
 
 [Interaktiven Workspace ausprobieren ↗](https://simtrade.cc.cd/#workflow) · [SimTradeDesk herunterladen](https://github.com/kay-ou/SimTradeDesk/releases/latest)
 
@@ -34,7 +34,7 @@ Regionales Beispiel wählen → Parameter ändern → speichern und starten → 
 
 | Strategie ohne Code erstellen | Einen Trade nachvollziehen |
 | :---: | :---: |
-| [![Strategie ohne Code erstellen](screenshot/workflows/de/lowcode-flow.gif)](screenshot/workflows/de/lowcode-flow/5.png) | [![Einen Trade nachvollziehen](screenshot/workflows/de/trade-replay.gif)](screenshot/workflows/de/trade-replay/2.png) |
+| [![Strategie ohne Code erstellen](screenshot/workflows/de/lowcode-flow.gif)](screenshot/workflows/de/lowcode-flow.gif) | [![Einen Trade nachvollziehen](screenshot/workflows/de/trade-replay.gif)](screenshot/workflows/de/trade-replay.gif) |
 | Aktienuniversum wählen, Filter und Rangfolge festlegen, Positionen und Risiko einstellen, dann prüfen und testen. | Eine Handelszeile anklicken, um den Kerzenchart mit Kauf-/Verkaufsmarkierungen und Volumen zu öffnen. |
 
 Die Low-Code- und Trade-Beispiele verwenden A-Aktien. Alle Demonstrationen nutzen Beispieldaten.
